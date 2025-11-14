@@ -179,3 +179,103 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+
+
+# =============================
+# Python
+# =============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+.env
+.venv/
+venv/
+ENV/
+
+# =============================
+# OS / Editor files
+# =============================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# =============================
+# Logs
+# =============================
+logs/
+*.log
+
+# =============================
+# Airflow
+# =============================
+airflow/logs/
+airflow/logs/*/*
+airflow/airflow.db
+airflow/airflow.db-journal
+airflow/*.pid
+
+# =============================
+# MLflow
+# =============================
+mlruns/
+!mlruns/README.md  # keep readme if you add one
+
+# =============================
+# DVC
+# =============================
+.dvc/tmp/
+.dvc/cache/
+dvc_remote/
+
+# ignore data folders but track .dvc pointer files
+data/raw/
+data/processed/
+!data/raw.dvc
+!data/processed.dvc
+
+# =============================
+# Docker
+# =============================
+*.tar
+*~ 
+docker-compose.override.yml
+
+# =============================
+# Jupyter
+# =============================
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/*
+
+# =============================
+# Prometheus & Grafana runtime
+# =============================
+monitoring/prometheus/data/
+monitoring/grafana/data/
+
+# =============================
+# Model Artifacts
+# =============================
+*.pkl
+*.joblib
+*.onnx
+*.h5
+
+# =============================
+# Environment & Secrets
+# =============================
+.env
+secrets.json
+*.key
+*.pem
+
+# =============================
+# Misc
+# =============================
+tmp/
+cache/
