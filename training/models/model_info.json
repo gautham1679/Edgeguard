@@ -1,5 +1,6 @@
 {
     "model_path": "C:\\Users\\91807\\Desktop\\COdes\\Edgeguard\\training\\models\\model.pkl",
     "accuracy": 0.75,
-    "auc": 0.9333333333333333
+    "auc": 0.9333333333333333,
+    "mlflow_run_id": "4dcca62d1d5f4a2ab05d0739e6b4c81b"
 }
